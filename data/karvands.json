@@ -1,0 +1,57 @@
+{
+    "bootcamp": {
+        "title": "Karvand Python",
+        "year": 2026
+    },
+    "karvands": [
+        {
+            "full_name": "MhTavassoli",
+            "email": "tavassoli.mh86@gmail.com",
+            "city": "Tehran",
+            "education": {
+                "degree": "PhD",
+                "field": "Governance"
+            },
+            "skills": [
+                {
+                    "name": "Programming",
+                    "level": "intintermediate",
+                    "score": 80
+                },
+                {
+                    "name": "Leadership",
+                    "level": "intintermediate",
+                    "score": 70
+                }
+            ],
+            "id": 1
+        },
+        {
+            "full_name": "AliHoseini",
+            "email": "ali.hoseini@gmail.com",
+            "city": "Mashhad",
+            "education": {
+                "degree": "PhD",
+                "field": "Quran"
+            },
+            "skills": [
+                {
+                    "name": "Thinking strategically",
+                    "level": "advanced",
+                    "score": 100
+                },
+                {
+                    "name": "Leadership",
+                    "level": "advanced",
+                    "score": 100
+                },
+                {
+                    "name": "Mentoring & Coaching",
+                    "level": "advanced",
+                    "score": 100
+                }
+            ],
+            "id": 2
+        }
+    ]
+}
