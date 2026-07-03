@@ -1,0 +1,19 @@
+{
+    "total_karvands": 2,
+    "bootcamp": {
+        "title": "Karvand Python",
+        "year": 2026
+    },
+    "total_skills": 5,
+    "average_skill_score": 90.0,
+    "unique_cities": [
+        "Mashhad",
+        "Tehran"
+    ],
+    "unique_skills": [
+        "Leadership",
+        "Mentoring & Coaching",
+        "Programming",
+        "Thinking strategically"
+    ]
+}
